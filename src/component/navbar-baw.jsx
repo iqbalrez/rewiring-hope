@@ -40,6 +40,7 @@ export default function BawNavbar() {
   }
 
   const isProgramActive = [
+    '/INS',
     '/teaching-the-healing-brain',
     '/teaching-the-resilient-brain',
     '/brain-awareness-week',
@@ -183,6 +184,22 @@ export default function BawNavbar() {
                 {isProgramsOpen && (
                   <div className='lg_992:absolute lg_992:left-0 lg_992:top-full lg_992:pt-2 z-50 w-full lg_992:w-64'>
                     <ul className='bg-gray-50 lg_992:bg-white dark:bg-slate-900 rounded-xl lg_992:shadow-lg border border-gray-100 dark:border-gray-800 py-2 text-slate-800 dark:text-white list-none'>
+                      {/* INS */}
+                      <li>
+                        <NavLink
+                          to='/INS'
+                          onClick={handleLinkClick}
+                          className={({ isActive }) =>
+                            `block px-4 py-2.5 text-sm font-medium transition-colors ${
+                              isActive
+                                ? 'text-blue-dark font-semibold bg-blue-dark/5'
+                                : 'hover:bg-gray-100 dark:hover:bg-slate-800 hover:text-blue-dark'
+                            }`
+                          }
+                        >
+                          INS
+                        </NavLink>
+                      </li>
                       {/* 1. Teaching the Brain Series */}
                       <li
                         className='relative'

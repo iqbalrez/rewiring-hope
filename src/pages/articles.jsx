@@ -2,7 +2,7 @@ import { Document, Page, pdfjs } from 'react-pdf';
 import React, { useEffect, useState, useCallback, useRef } from 'react';
 
 import { Link } from 'react-router-dom';
-import Navbar from '../component/navbar';
+import BawNavbar from '../component/navbar-baw';
 import Footer from '../component/Footer';
 
 import TeamImage from '../assets/images/bg/home-hero.png';
@@ -512,7 +512,7 @@ export default function ArticlesPage() {
   return (
     <>
       <div className='flex flex-col min-h-screen'>
-        <Navbar />
+        <BawNavbar />
 
         {/* ─── 1. HERO ─── */}
         <section
