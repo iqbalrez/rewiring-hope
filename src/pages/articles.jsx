@@ -361,7 +361,7 @@ function PdfModal({ url, title, onClose }) {
             loading={
               <div className='flex flex-col items-center justify-center gap-2 text-gray-400 min-h-[50vh]'>
                 <i className='uil uil-spinner-alt text-3xl animate-spin' />
-                <span className='text-sm'>Memuat PDF...</span>
+                <span className='text-sm'>Memuat File PDF...</span>
               </div>
             }
           >
